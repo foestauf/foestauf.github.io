@@ -1,7 +1,7 @@
 {
   "name": "foestauf-portfolio",
   "version": "1.0.0",
-  "description": "Rob McKee \u2014 Retro desktop portfolio",
+  "description": "Rob McKee — Retro desktop portfolio",
   "type": "module",
   "packageManager": "pnpm@11.29.1",
   "repository": {
@@ -19,7 +19,8 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "clean": "rimraf dist",
-    "format": "prettier --write '**/*.{ts,tsx,js,json,css}'"
+    "format": "prettier --write '**/*.{ts,tsx,js,json,css}'",
+    "test": "playwright test"
   },
   "dependencies": {
     "react": "^19.0.0",
@@ -28,6 +29,7 @@
     "zustand": "^5.0.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/vite": "^4.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
