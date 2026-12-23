@@ -14,8 +14,7 @@ Deployed to GitHub Pages from the `gh-pages` branch.
 - **Build:** `pnpm build` (runs `tsc && vite build`)
 - **Preview production build:** `pnpm preview`
 - **Format:** `pnpm format` (Prettier)
-
-No test framework is configured.
+- **Smoke tests:** `pnpm test` (Playwright, in `tests/`; builds and serves the production site itself). First run needs `pnpm exec playwright install chromium`. CI runs these in the required `build` check, which gates Renovate automerges.
 
 ## Tech Stack
 
